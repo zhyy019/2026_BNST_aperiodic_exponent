@@ -1,0 +1,1 @@
+# 2026_BNST_aperiodic_exponent
